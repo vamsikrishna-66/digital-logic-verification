@@ -1,0 +1,11 @@
+Startpoint: req_reg[0]
+Endpoint: grant_reg[0]
+Path Group: core_clk
+Path Type: max
+    0.210 slack (MET)
+
+Startpoint: req_reg[2]
+Endpoint: grant_reg[2]
+Path Group: core_clk
+Path Type: min
+    0.000 slack (MET)
